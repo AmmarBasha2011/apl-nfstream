@@ -3,7 +3,7 @@
  "package": "nfstream",
  "version": "1.0.0",
  "title": "مكتبة nfstream للغة APL",
- "description": "مكتبة nfstream للغة APL. كلمات عربية للغة APL تلف حزمة nfstream.",
+ "description": "تحليل حزم الشبكة بأسماء عربية: التدفقات والمقاييس والإضافات.",
  "entry": "nfstream_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
